@@ -72,3 +72,33 @@ node index.js delete sample.txt
 
 Ma. Jamaica LJ J. Lago  
 IV-BSIT A
+
+
+
+## Set 2 - Node.js
+
+### N4 - Basic HTTP Server
+
+**Description:** A Node.js HTTP server that serves different HTML pages based on the requested URL.
+
+**Features:**
+- Runs on port 8000
+- Displays a home page with my name and section
+- Provides an About page with a short introduction
+- Provides a Contact page
+- Returns a 404 status code for unknown routes
+
+**How to Run:**
+
+`node set2/n4-server/server.js`
+
+**Activity Folder:** [N4 Basic HTTP Server](set2/n4-server/)
+
+**Available Routes:**
+
+| Route | Page | Status |
+|---|---|---|
+| `/` | Home | 200 |
+| `/about` | About | 200 |
+| `/contact` | Contact | 200 |
+| `/missing` | Page not found | 404 |
