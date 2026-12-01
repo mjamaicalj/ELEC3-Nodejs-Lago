@@ -121,3 +121,35 @@ IV-BSIT A
 **404 Not Found Page**
 
 ![404 Page](set2/n4-server/screenshots/n4-404.png)
+
+
+
+### N5 - REST API for Books
+
+**Description:** A Node.js REST API that manages book records.
+
+**Features:**
+- GET all books
+- GET a book by ID
+- POST a new book
+- PUT to update a book
+- DELETE a book
+- JSON responses with HTTP status codes
+
+**API Endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/books | Display all books |
+| GET | /api/books/:id | Find a book by ID |
+| POST | /api/books | Add a new book |
+| PUT | /api/books/:id | Update a book |
+| DELETE | /api/books/:id | Delete a book |
+
+**How to Run:**
+
+`node set2/n5-api/server.js`
+
+**Server URL:** http://127.0.0.1:8001/api/books
+
+**Activity Folder:** [N5 REST API](set2/n5-api/)
