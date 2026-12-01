@@ -153,3 +153,26 @@ IV-BSIT A
 **Server URL:** http://127.0.0.1:8001/api/books
 
 **Activity Folder:** [N5 REST API](set2/n5-api/)
+
+
+### N5 Screenshots
+
+**GET All Books**
+
+![GET All Books](set2/n5-api/screenshots/n5-get-all.png)
+
+**GET Book by ID**
+
+![GET Book by ID](set2/n5-api/screenshots/n5-get-id.png)
+
+**POST - Create Book**
+
+![POST Book](set2/n5-api/screenshots/n5-post.png)
+
+**PUT - Update Book**
+
+![PUT Book](set2/n5-api/screenshots/n5-put.png)
+
+**DELETE - Remove Book**
+
+![DELETE Book](set2/n5-api/screenshots/n5-delete.png)
