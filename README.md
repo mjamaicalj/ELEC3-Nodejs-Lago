@@ -102,3 +102,22 @@ IV-BSIT A
 | `/about` | About | 200 |
 | `/contact` | Contact | 200 |
 | `/missing` | Page not found | 404 |
+
+
+### N4 Screenshots
+
+**Home Page**
+
+![Home Page](set2/n4-server/screenshots/n4-home.png)
+
+**About Page**
+
+![About Page](set2/n4-server/screenshots/n4-about.png)
+
+**Contact Page**
+
+![Contact Page](set2/n4-server/screenshots/n4-contact.png)
+
+**404 Not Found Page**
+
+![404 Page](set2/n4-server/screenshots/n4-404.png)
