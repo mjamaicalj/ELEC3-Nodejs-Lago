@@ -176,3 +176,77 @@ IV-BSIT A
 **DELETE - Remove Book**
 
 ![DELETE Book](set2/n5-api/screenshots/n5-delete.png)
+
+
+
+
+### N6 - Middleware and API Testing
+
+**Description:** A Node.js Books API that demonstrates request logging and JSON response header middleware.
+
+**Features:**
+- GET all books and GET book by ID
+- POST to create a book
+- PUT to update a book
+- DELETE to remove a book
+- Log HTTP requests with timestamps
+- Set JSON response headers
+- Test API endpoints using Thunder Client
+
+**Middleware:**
+1. Request Logger - Displays HTTP method, URL, and timestamp in the terminal.
+2. JSON Header Middleware - Sets the response Content-Type to application/json.
+
+**API Endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/books | Display all books |
+| GET | /api/books/:id | Find a book |
+| POST | /api/books | Add a book |
+| PUT | /api/books/:id | Update a book |
+| DELETE | /api/books/:id | Delete a book |
+
+**How to Run:**
+
+`node set2/n6-middleware/server.js`
+
+**Server URL:** http://127.0.0.1:8002/api/books
+
+**Activity Folder:** [N6 Middleware](set2/n6-middleware/)
+
+**Written Answers:** [N6 Answers](set2/n6-middleware/N6_answers.docx)
+
+### N6 Screenshots
+
+**GET All Books**
+
+![GET All](set2/n6-middleware/screenshots/n6-get-all.png)
+
+**GET Book by ID**
+
+![GET by ID](set2/n6-middleware/screenshots/n6-get-id.png)
+
+**POST Book**
+
+![POST](set2/n6-middleware/screenshots/n6-post.png)
+
+**PUT Book**
+
+![PUT](set2/n6-middleware/screenshots/n6-put.png)
+
+**DELETE Book**
+
+![DELETE](set2/n6-middleware/screenshots/n6-delete.png)
+
+**Request Logger Middleware**
+
+![Logger](set2/n6-middleware/screenshots/n6-logger.png)
+
+
+**JSON Header Middleware**
+
+![N6 JSON Header](set2/n6-middleware/screenshots/n6-json-header.png)
+
+
+
