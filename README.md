@@ -4,11 +4,15 @@
 **Name:** Ma. Jamaica LJ J. Lago  
 **Section:** IV-BSIT A  
 **Course:** ELEC 3 - Node.js  
-**Set:** 1
+**Set:** 1 and 2
 
 ## Project Overview
 
-This repository contains my ELEC 3 Node.js activities for Set 1. The activities demonstrate npm package management, JavaScript modules, command-line arguments, and file system operations.
+This repository contains my ELEC 3 Node.js activities for Set 1 and Set 2.
+
+Set 1 covers npm package management, JavaScript modules, command-line arguments, and file system operations.
+
+Set 2 covers HTTP servers, REST-style APIs, CRUD operations, middleware, and API testing.
 
 ## Set 1 Activities
 
@@ -72,3 +76,181 @@ node index.js delete sample.txt
 
 Ma. Jamaica LJ J. Lago  
 IV-BSIT A
+
+
+
+## Set 2 - Node.js
+
+### N4 - Basic HTTP Server
+
+**Description:** A Node.js HTTP server that serves different HTML pages based on the requested URL.
+
+**Features:**
+- Runs on port 8000
+- Displays a home page with my name and section
+- Provides an About page with a short introduction
+- Provides a Contact page
+- Returns a 404 status code for unknown routes
+
+**How to Run:**
+
+`node set2/n4-server/server.js`
+
+**Activity Folder:** [N4 Basic HTTP Server](set2/n4-server/)
+
+**Available Routes:**
+
+| Route | Page | Status |
+|---|---|---|
+| `/` | Home | 200 |
+| `/about` | About | 200 |
+| `/contact` | Contact | 200 |
+| `/missing` | Page not found | 404 |
+
+
+### N4 Screenshots
+
+**Home Page**
+
+![Home Page](set2/n4-server/screenshots/n4-home.png)
+
+**About Page**
+
+![About Page](set2/n4-server/screenshots/n4-about.png)
+
+**Contact Page**
+
+![Contact Page](set2/n4-server/screenshots/n4-contact.png)
+
+**404 Not Found Page**
+
+![404 Page](set2/n4-server/screenshots/n4-404.png)
+
+
+
+### N5 - REST API for Books
+
+**Description:** A Node.js REST API that manages book records.
+
+**Features:**
+- GET all books
+- GET a book by ID
+- POST a new book
+- PUT to update a book
+- DELETE a book
+- JSON responses with HTTP status codes
+
+**API Endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/books | Display all books |
+| GET | /api/books/:id | Find a book by ID |
+| POST | /api/books | Add a new book |
+| PUT | /api/books/:id | Update a book |
+| DELETE | /api/books/:id | Delete a book |
+
+**How to Run:**
+
+`node set2/n5-api/server.js`
+
+**Server URL:** http://127.0.0.1:8001/api/books
+
+**Activity Folder:** [N5 REST API](set2/n5-api/)
+
+
+### N5 Screenshots
+
+**GET All Books**
+
+![GET All Books](set2/n5-api/screenshots/n5-get-all.png)
+
+**GET Book by ID**
+
+![GET Book by ID](set2/n5-api/screenshots/n5-get-id.png)
+
+**POST - Create Book**
+
+![POST Book](set2/n5-api/screenshots/n5-post.png)
+
+**PUT - Update Book**
+
+![PUT Book](set2/n5-api/screenshots/n5-put.png)
+
+**DELETE - Remove Book**
+
+![DELETE Book](set2/n5-api/screenshots/n5-delete.png)
+
+
+
+
+### N6 - Middleware and API Testing
+
+**Description:** A Node.js Books API that demonstrates request logging and JSON response header middleware.
+
+**Features:**
+- GET all books and GET book by ID
+- POST to create a book
+- PUT to update a book
+- DELETE to remove a book
+- Log HTTP requests with timestamps
+- Set JSON response headers
+- Test API endpoints using Thunder Client
+
+**Middleware:**
+1. Request Logger - Displays HTTP method, URL, and timestamp in the terminal.
+2. JSON Header Middleware - Sets the response Content-Type to application/json.
+
+**API Endpoints:**
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/books | Display all books |
+| GET | /api/books/:id | Find a book |
+| POST | /api/books | Add a book |
+| PUT | /api/books/:id | Update a book |
+| DELETE | /api/books/:id | Delete a book |
+
+**How to Run:**
+
+`node set2/n6-middleware/server.js`
+
+**Server URL:** http://127.0.0.1:8002/api/books
+
+**Activity Folder:** [N6 Middleware](set2/n6-middleware/)
+
+**Written Answers:** [N6 Answers](set2/n6-middleware/N6_answers.docx)
+
+### N6 Screenshots
+
+**GET All Books**
+
+![GET All](set2/n6-middleware/screenshots/n6-get-all.png)
+
+**GET Book by ID**
+
+![GET by ID](set2/n6-middleware/screenshots/n6-get-id.png)
+
+**POST Book**
+
+![POST](set2/n6-middleware/screenshots/n6-post.png)
+
+**PUT Book**
+
+![PUT](set2/n6-middleware/screenshots/n6-put.png)
+
+**DELETE Book**
+
+![DELETE](set2/n6-middleware/screenshots/n6-delete.png)
+
+**Request Logger Middleware**
+
+![Logger](set2/n6-middleware/screenshots/n6-logger.png)
+
+
+**JSON Header Middleware**
+
+![N6 JSON Header](set2/n6-middleware/screenshots/n6-json-header.png)
+
+
+
