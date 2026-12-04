@@ -4,11 +4,15 @@
 **Name:** Ma. Jamaica LJ J. Lago  
 **Section:** IV-BSIT A  
 **Course:** ELEC 3 - Node.js  
-**Set:** 1
+**Set:** 1 and 2
 
 ## Project Overview
 
-This repository contains my ELEC 3 Node.js activities for Set 1. The activities demonstrate npm package management, JavaScript modules, command-line arguments, and file system operations.
+This repository contains my ELEC 3 Node.js activities for Set 1 and Set 2.
+
+Set 1 covers npm package management, JavaScript modules, command-line arguments, and file system operations.
+
+Set 2 covers HTTP servers, REST-style APIs, CRUD operations, middleware, and API testing.
 
 ## Set 1 Activities
 
